@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-01",
+    categoria: "Instagram",
+    titulo: "🃏 WILDCARD | GOIÂNIA",
+    bajada: "🃏 WILDCARD | GOIÂNIA  João Teixeira (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenido! 🗓️ 4 al 6 de diciembre · Autódromo Ayrton Senn",
+    imagen: "NOTICIAS-IG/DgaQHQVEXL0.jpg",
+    ig: "DgaQHQVEXL0",
+    cuerpo: "🃏 WILDCARD | GOIÂNIA<br><br>João Teixeira (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenido!<br>🗓️ 4 al 6 de diciembre · Autódromo Ayrton Senna<br><br>🇬🇧 João Teixeira (Brazil) joins the grid for the Mobil Moto4 Latin Cup final in Goiânia. Welcome!<br>🗓️ December 4–6 · Autódromo Ayrton Senna<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania #Wildcard"
+  },
+  {
     fecha: "2026-11-30",
     categoria: "Instagram",
     titulo: "🃏 WILDCARD | GOIÂNIA",

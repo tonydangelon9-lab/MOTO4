@@ -17,6 +17,15 @@ window.NOTICIAS = [
     fecha: "2026-12-02",
     categoria: "Instagram",
     titulo: "🃏 WILDCARD | GOIÂNIA",
+    bajada: "🃏 WILDCARD | GOIÂNIA  Fernanda Marçon (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenida! 🗓️ 4 al 6 de diciembre · Autódromo Ayrton Se",
+    imagen: "NOTICIAS-IG/Dgdk_TzEa1S.jpg",
+    ig: "Dgdk_TzEa1S",
+    cuerpo: "🃏 WILDCARD | GOIÂNIA<br><br>Fernanda Marçon (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenida!<br>🗓️ 4 al 6 de diciembre · Autódromo Ayrton Senna<br><br>🇬🇧 Fernanda Marçon (Brazil) joins the grid for the Mobil Moto4 Latin Cup final in Goiânia. Welcome!<br>🗓️ December 4–6 · Autódromo Ayrton Senna<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania #Wildcard"
+  },
+  {
+    fecha: "2026-12-02",
+    categoria: "Instagram",
+    titulo: "🃏 WILDCARD | GOIÂNIA",
     bajada: "🃏 WILDCARD | GOIÂNIA  Gustavo Akio Honda (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenido! 🗓️ 4 al 6 de diciembre · Autódromo Ayrton",
     imagen: "NOTICIAS-IG/Dgc06xvEaio.jpg",
     ig: "Dgc06xvEaio",

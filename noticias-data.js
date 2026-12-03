@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-03",
+    categoria: "Instagram",
+    titulo: "🃏 WILDCARD | GOIÂNIA",
+    bajada: "🃏 WILDCARD | GOIÂNIA  Willian Santos de Oliveira (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenido! 🗓️ 4 al 6 de diciembre · Autódrom",
+    imagen: "NOTICIAS-IG/DgfZry2GNZe.jpg",
+    ig: "DgfZry2GNZe",
+    cuerpo: "🃏 WILDCARD | GOIÂNIA<br><br>Willian Santos de Oliveira (Brasil) se suma a la parrilla de la final de la Mobil Moto4 Latin Cup en Goiânia. ¡Bienvenido!<br>🗓️ 4 al 6 de diciembre · Autódromo Ayrton Senna<br><br>🇬🇧 Willian Santos de Oliveira (Brazil) joins the grid for the Mobil Moto4 Latin Cup final in Goiânia. Welcome!<br>🗓️ December 4–6 · Autódromo Ayrton Senna<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania #Wildcard"
+  },
+  {
     fecha: "2026-12-02",
     categoria: "Instagram",
     titulo: "🃏 WILDCARD | GOIÂNIA",

@@ -16,6 +16,24 @@ window.NOTICIAS = [
   {
     fecha: "2026-12-05",
     categoria: "Instagram",
+    titulo: "CAMPEÓN 2026 🏆",
+    bajada: "CAMPEÓN 2026 🏆 Alberto Enriquez (@albertoenriquez26) es el campeón de la Mobil Moto4 Latin Cup 2026. Con su 2.º puesto en la Carrera 1 de Goiânia, el título ya es suyo con una car",
+    imagen: "NOTICIAS-IG/Dgk8tgBnB5M.jpg",
+    ig: "Dgk8tgBnB5M",
+    cuerpo: "CAMPEÓN 2026 🏆<br>Alberto Enriquez (@albertoenriquez26) es el campeón de la Mobil Moto4 Latin Cup 2026. Con su 2.º puesto en la Carrera 1 de Goiânia, el título ya es suyo con una carrera por delante. ¡Felicitaciones, campeón! 🇪🇨<br><br>🇬🇧 2026 CHAMPION 🏆<br>Alberto Enriquez (@albertoenriquez26) is the 2026 Mobil Moto4 Latin Cup champion. His 2nd place in Race 1 at Goiânia seals the title with one race to go. Congratulations, champion! 🇪🇨<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @mobil_lubricantes_moove @hondamotosbr @hondaracingbr @pirellimoto @smkhelmets @aquiles_suit @impovar.cl @fim_latinamerica @roadtomotogp<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
+    fecha: "2026-12-05",
+    categoria: "Instagram",
+    titulo: "CARRERA 1 · GOIÂNIA 🏁",
+    bajada: "CARRERA 1 · GOIÂNIA 🏁 Andoni Dominguez gana la Carrera 1 por 0.175 sobre Alberto Enriquez. Murilo Gomes completa el podio, a 0.310, y marca la vuelta rápida (1:33.964). Mañana, Ca",
+    imagen: "NOTICIAS-IG/Dgk4CPlnKWT.jpg",
+    ig: "Dgk4CPlnKWT",
+    cuerpo: "CARRERA 1 · GOIÂNIA 🏁<br>Andoni Dominguez gana la Carrera 1 por 0.175 sobre Alberto Enriquez. Murilo Gomes completa el podio, a 0.310, y marca la vuelta rápida (1:33.964). Mañana, Carrera 2 a las 11:50 (hora de Brasilia). Resultados provisionales.<br><br>🇬🇧 RACE 1 · GOIÂNIA 🏁<br>Andoni Dominguez wins Race 1 by 0.175 from Alberto Enriquez. Murilo Gomes completes the podium, 0.310 behind, and sets the fastest lap (1:33.964). Tomorrow, Race 2 at 11:50 am (Brasília time). Provisional results.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
+    fecha: "2026-12-05",
+    categoria: "Instagram",
     titulo: "LA FINAL, DESDE ADENTRO 🏁",
     bajada: "LA FINAL, DESDE ADENTRO 🏁 Así se vive la Mobil Moto4 Latin Cup en Goiânia: box, pista y pilotos camino al título.  🇬🇧 THE FINAL, FROM THE INSIDE 🏁 This is the Mobil Moto4 Latin",
     imagen: "NOTICIAS-IG/DgkUaqvCgLL.jpg",

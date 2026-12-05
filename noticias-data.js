@@ -14,6 +14,24 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-05",
+    categoria: "Instagram",
+    titulo: "LA FINAL, DESDE ADENTRO 🏁",
+    bajada: "LA FINAL, DESDE ADENTRO 🏁 Así se vive la Mobil Moto4 Latin Cup en Goiânia: box, pista y pilotos camino al título.  🇬🇧 THE FINAL, FROM THE INSIDE 🏁 This is the Mobil Moto4 Latin",
+    imagen: "NOTICIAS-IG/DgkUaqvCgLL.jpg",
+    ig: "DgkUaqvCgLL",
+    cuerpo: "LA FINAL, DESDE ADENTRO 🏁<br>Así se vive la Mobil Moto4 Latin Cup en Goiânia: box, pista y pilotos camino al título.<br><br>🇬🇧 THE FINAL, FROM THE INSIDE 🏁<br>This is the Mobil Moto4 Latin Cup in Goiânia: the box, the track and the riders chasing the title.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
+    fecha: "2026-12-05",
+    categoria: "Instagram",
+    titulo: "VIERNES EN GOIÂNIA 🏁",
+    bajada: "VIERNES EN GOIÂNIA 🏁 Primer día de la final de la Mobil Moto4 Latin Cup en el Autódromo Ayrton Senna: dos tandas libres y la Clasificación 1. Hoy sábado, Clasificación 2 (09:20) y",
+    imagen: "NOTICIAS-IG/DgkQ3-ujnHb.jpg",
+    ig: "DgkQ3-ujnHb",
+    cuerpo: "VIERNES EN GOIÂNIA 🏁<br>Primer día de la final de la Mobil Moto4 Latin Cup en el Autódromo Ayrton Senna: dos tandas libres y la Clasificación 1. Hoy sábado, Clasificación 2 (09:20) y Carrera 1 (14:15), hora de Brasilia.<br><br>🇬🇧 FRIDAY IN GOIÂNIA 🏁<br>Day one of the Mobil Moto4 Latin Cup final at the Ayrton Senna circuit: two free practice sessions and Qualifying 1. Today, Qualifying 2 (9:20 am) and Race 1 (2:15 pm), Brasília time.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @roadtomotogp @fim_latinamerica<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
     fecha: "2026-12-03",
     categoria: "Instagram",
     titulo: "🃏 WILDCARD | GOIÂNIA",

@@ -16,6 +16,15 @@ window.NOTICIAS = [
   {
     fecha: "2026-12-06",
     categoria: "Instagram",
+    titulo: "CARRERA 2 · GOIÂNIA 🏁",
+    bajada: "CARRERA 2 · GOIÂNIA 🏁 ¡Santiago Gossa gana la última carrera de la temporada! Se impone por 0,002 s sobre Andoni Dominguez, y el campeón Alberto Enriquez completa el podio a 0,003",
+    imagen: "NOTICIAS-IG/DgnPnjQIJsB.jpg",
+    ig: "DgnPnjQIJsB",
+    cuerpo: "CARRERA 2 · GOIÂNIA 🏁<br>¡Santiago Gossa gana la última carrera de la temporada! Se impone por 0,002 s sobre Andoni Dominguez, y el campeón Alberto Enriquez completa el podio a 0,003 s: tres pilotos en tres milésimas. Kensei Matsudaira marca la vuelta rápida (1:32.982). Resultados provisionales.<br><br>🇬🇧 RACE 2 · GOIÂNIA 🏁<br>Santiago Gossa wins the last race of the season! He beats Andoni Dominguez by 0.002 s, and champion Alberto Enriquez completes the podium 0.003 s back: three riders within three thousandths. Kensei Matsudaira sets the fastest lap (1:32.982). Provisional results.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @hondamotosbr @hondaracingbr @pirellimoto @smkhelmets @aquiles_suit @impovar.cl @fim_latinamerica @roadtomotogp<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
+    fecha: "2026-12-06",
+    categoria: "Instagram",
     titulo: "SÁBADO EN GOIÂNIA 🏁",
     bajada: "SÁBADO EN GOIÂNIA 🏁 Clasificación 2 y Carrera 1 de la final de la Mobil Moto4 Latin Cup en el Autódromo Ayrton Senna. Andoni Dominguez ganó la Carrera 1 y Alberto Enriquez se coro",
     imagen: "NOTICIAS-IG/DgmsbDlnDFg.jpg",

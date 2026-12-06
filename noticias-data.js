@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-06",
+    categoria: "Instagram",
+    titulo: "SÁBADO EN GOIÂNIA 🏁",
+    bajada: "SÁBADO EN GOIÂNIA 🏁 Clasificación 2 y Carrera 1 de la final de la Mobil Moto4 Latin Cup en el Autódromo Ayrton Senna. Andoni Dominguez ganó la Carrera 1 y Alberto Enriquez se coro",
+    imagen: "NOTICIAS-IG/DgmsbDlnDFg.jpg",
+    ig: "DgmsbDlnDFg",
+    cuerpo: "SÁBADO EN GOIÂNIA 🏁<br>Clasificación 2 y Carrera 1 de la final de la Mobil Moto4 Latin Cup en el Autódromo Ayrton Senna. Andoni Dominguez ganó la Carrera 1 y Alberto Enriquez se coronó campeón 2026. Hoy domingo, Carrera 2 a las 11:50, hora de Brasilia.<br><br>🇬🇧 SATURDAY IN GOIÂNIA 🏁<br>Qualifying 2 and Race 1 of the Mobil Moto4 Latin Cup final at the Ayrton Senna circuit. Andoni Dominguez won Race 1 and Alberto Enriquez was crowned 2026 champion. Today, Race 2 at 11:50 am, Brasília time.<br><br>📸 2soulphoto<br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @hondamotosbr @hondaracingbr @pirellimoto @smkhelmets @fim_latinamerica @roadtomotogp<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
     fecha: "2026-12-05",
     categoria: "Instagram",
     titulo: "CAMPEÓN 2026 🏆",

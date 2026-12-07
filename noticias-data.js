@@ -24,6 +24,42 @@ window.NOTICIAS = [
   },
   {
     fecha: "2026-12-06",
+    categoria: "Team Junior",
+    titulo: "TEAM JUNIOR LATIN AMERICA PRESENTÓ A SUS PILOTOS 2027 💜",
+    bajada: "Mahdi Salem, Pedro Varela de Matos, Murilo Gomes y Ulises Weyrauch correrán con el Team Junior Latin America la categoría Moto4 del FIM MotoJunior 2027.",
+    imagen: "NOTICIAS-IG/Dgm6WbqjVqa.jpg",
+    ig: "Dgm6WbqjVqa",
+    cuerpo: "🇵🇸 Mahdi Salem · 🇵🇹 Pedro Varela de Matos · 🇧🇷 Murilo Gomes · 🇵🇷 Ulises Weyrauch<br><br>Ellos son los pilotos del Team Junior Latin America para el FIM MotoJunior 2027. Cuatro pilotos, cuatro países y un mismo camino: de Latinoamérica a Europa. Presentados el 5 de diciembre de 2026 en el Autódromo Internacional de Goiânia, Brasil, durante la final de la Mobil Moto4 Latin Cup.<br><br>🇬🇧 Meet Team Junior Latin America's riders for the 2027 FIM MotoJunior. Four riders, four countries, one road: from Latin America to Europe. Unveiled on 5 December 2026 at the Autódromo Internacional de Goiânia, Brazil, during the Mobil Moto4 Latin Cup final.<br><br>📸 @teamjuniorlatinamerica"
+  },
+  {
+    fecha: "2026-12-06",
+    categoria: "Team Junior",
+    titulo: "MAHDI SALEM · TEAM JUNIOR LATIN AMERICA 2027",
+    bajada: "🇵🇸 Mahdi Salem, 16 años: 2.º en San Nicolás por solo 0,017 segundos en la Mobil Moto4 Latin Cup 2026. En 2027 corre el FIM MotoJunior con el Team Junior Latin America.",
+    imagen: "NOTICIAS-IG/DgnLfV4mOH4.jpg",
+    ig: "DgnLfV4mOH4",
+    cuerpo: "🇵🇸 Mahdi Salem · 16 años<br><br>En la Mobil Moto4 Latin Cup 2026 fue 2.º en San Nicolás por solo 0,017 segundos y fue invitado a la selección de la Red Bull Rookies Cup. En 2027 corre el FIM MotoJunior con el Team Junior Latin America. 💜<br><br>🇬🇧 In the 2026 Mobil Moto4 Latin Cup he finished 2nd at San Nicolás by just 0.017 s and was invited to the Red Bull Rookies Cup Selection Event. In 2027 he races the FIM MotoJunior with Team Junior Latin America. 💜"
+  },
+  {
+    fecha: "2026-12-06",
+    categoria: "Team Junior",
+    titulo: "MURILO GOMES · TEAM JUNIOR LATIN AMERICA 2027",
+    bajada: "🇧🇷 Murilo Gomes, 15 años: dos poles en la Mobil Moto4 Latin Cup 2026, en Interlagos y San Nicolás. En 2027 corre el FIM MotoJunior con el Team Junior Latin America.",
+    imagen: "NOTICIAS-IG/Dgnt0hRFHcJ.jpg",
+    ig: "Dgnt0hRFHcJ",
+    cuerpo: "🇧🇷 Murilo Gomes · 15 años<br><br>Dos poles en la Mobil Moto4 Latin Cup 2026, en Interlagos y San Nicolás, e invitado a la selección de la Red Bull Rookies Cup. En 2027 corre el FIM MotoJunior con el Team Junior Latin America. 💜<br><br>🇬🇧 Two poles in the 2026 Mobil Moto4 Latin Cup, at Interlagos and San Nicolás, and an invitation to the Red Bull Rookies Cup Selection Event. In 2027 he races the FIM MotoJunior with Team Junior Latin America. 💜"
+  },
+  {
+    fecha: "2026-12-06",
+    categoria: "Team Junior",
+    titulo: "ULISES WEYRAUCH · TEAM JUNIOR LATIN AMERICA 2027",
+    bajada: "🇵🇷 Ulises Weyrauch, 16 años: toda la temporada 2026 en la Mobil Moto4 Latin Cup. En 2027 corre el FIM MotoJunior con el Team Junior Latin America.",
+    imagen: "NOTICIAS-IG/Dgn-_L7jU4b.jpg",
+    ig: "Dgn-_L7jU4b",
+    cuerpo: "🇵🇷 Ulises Weyrauch · 16 años<br><br>Toda la temporada 2026 en la Mobil Moto4 Latin Cup e invitado a la selección de la Red Bull Rookies Cup. En 2027 corre el FIM MotoJunior con el Team Junior Latin America. 💜<br><br>🇬🇧 A full 2026 season in the Mobil Moto4 Latin Cup and an invitation to the Red Bull Rookies Cup Selection Event. In 2027 he races the FIM MotoJunior with Team Junior Latin America. 💜"
+  },
+  {
+    fecha: "2026-12-06",
     categoria: "Instagram",
     titulo: "CARRERA 2 · GOIÂNIA 🏁",
     bajada: "CARRERA 2 · GOIÂNIA 🏁 ¡Santiago Gossa gana la última carrera de la temporada! Se impone por 0,002 s sobre Andoni Dominguez, y el campeón Alberto Enriquez completa el podio a 0,003",

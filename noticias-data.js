@@ -140,24 +140,6 @@ window.NOTICIAS = [
     cuerpo: "CAMINO A GOIÂNIA. Kensei Matsudaira (Estados Unidos) llega a la gran final de la Mobil Moto4 Latin Cup en el puesto 2 del campeonato, con 201 puntos, a 18,5 del líder: es el único que todavía puede pelear el título con Alberto Enriquez en las dos últimas carreras del año.<br>Goiânia · 4-6 dic<br><br>🇬🇧 ROAD TO GOIÂNIA. Kensei Matsudaira (USA) heads into the Mobil Moto4 Latin Cup grand final second in the championship, on 201 points and 18.5 behind the leader: he is the only rider who can still fight Alberto Enriquez for the title in the final two races of the year.<br>Goiânia · Dec 4–6<br><br>@mobil.moove @roadtomotogp @hondaracingbr @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Moto4"
   },
   {
-    fecha: "2026-11-20",
-    categoria: "Instagram",
-    titulo: "Os dois selecionados da Seletiva Mobil Moto4 Brasil 2027, João Teixeira e Willian Santos…",
-    bajada: "Os dois selecionados da Seletiva Mobil Moto4 Brasil 2027, João Teixeira e Willian Santos, ao lado de Murilo Gomes, piloto oficial da Mobil Moto4 Latin Cup. 🇧🇷 @joaoteixeira_jt14 ",
-    imagen: "NOTICIAS-IG/Df97agCEe9j.jpg",
-    ig: "Df97agCEe9j",
-    cuerpo: "Os dois selecionados da Seletiva Mobil Moto4 Brasil 2027, João Teixeira e Willian Santos, ao lado de Murilo Gomes, piloto oficial da Mobil Moto4 Latin Cup. 🇧🇷 @joaoteixeira_jt14 @piloto_willian_santos @pilotomurilogomes <br><br>Obrigado @mobil.moove @hondamotosbr @kartnovaodessa @pedroventuro_fimla @fim_latinamerica <br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP #SeletivaMoto4 #NovaOdessa #Mobil"
-  },
-  {
-    fecha: "2026-11-19",
-    categoria: "Instagram",
-    titulo: "🥈 Willian Santos de Oliveira conquistou a 2ª vaga da Seletiva Mobil Moto4 Brasil 2027, …",
-    bajada: "🥈 Willian Santos de Oliveira conquistou a 2ª vaga da Seletiva Mobil Moto4 Brasil 2027, com 50% da inscrição 2027. Parabéns, Willian! @piloto_willian_santos   Obrigado @mobil.moove",
-    imagen: "NOTICIAS-IG/Df7_1WGlPry.jpg",
-    ig: "Df7_1WGlPry",
-    cuerpo: "🥈 Willian Santos de Oliveira conquistou a 2ª vaga da Seletiva Mobil Moto4 Brasil 2027, com 50% da inscrição 2027. Parabéns, Willian! @piloto_willian_santos <br><br>Obrigado @mobil.moove @hondamotosbr @kartnovaodessa @pedroventuro_fimla @fim_latinamerica <br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP #SeletivaMoto4 #NovaOdessa #Mobil"
-  },
-  {
     fecha: "2026-11-19",
     categoria: "Instagram",
     titulo: "CAMINO A GOIÂNIA. Andoni Domínguez (Nicaragua) llega a la gran final de la Mobil Moto4 L…",
@@ -167,42 +149,6 @@ window.NOTICIAS = [
     cuerpo: "CAMINO A GOIÂNIA. Andoni Domínguez (Nicaragua) llega a la gran final de la Mobil Moto4 Latin Cup en el puesto 3 del campeonato, con 131,5 puntos. Dos carreras por delante para defender su lugar en el podio final de la temporada.<br>Goiânia · 4-6 dic<br><br>@mobil.moove @roadtomotogp @hondaracingbr @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Moto4"
   },
   {
-    fecha: "2026-11-19",
-    categoria: "Instagram",
-    titulo: "🥇 João Moreira Guimarães Teixeira conquistou a 1ª vaga da Seletiva Mobil Moto4 Brasil 2…",
-    bajada: "🥇 João Moreira Guimarães Teixeira conquistou a 1ª vaga da Seletiva Mobil Moto4 Brasil 2027 e vai correr a Mobil Moto4 Latin Cup 2027 com 100% da inscrição coberta. Parabéns, João!",
-    imagen: "NOTICIAS-IG/Df7WnYTDa3Z.jpg",
-    ig: "Df7WnYTDa3Z",
-    cuerpo: "🥇 João Moreira Guimarães Teixeira conquistou a 1ª vaga da Seletiva Mobil Moto4 Brasil 2027 e vai correr a Mobil Moto4 Latin Cup 2027 com 100% da inscrição coberta. Parabéns, João! @joaoteixeira_jt14 <br><br>Obrigado @mobil.moove @hondamotosbr @kartnovaodessa @pedroventuro_fimla @fim_latinamerica <br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP #SeletivaMoto4 #NovaOdessa #Mobil"
-  },
-  {
-    fecha: "2026-11-19",
-    categoria: "Instagram",
-    titulo: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Missão cumprida!",
-    bajada: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Missão cumprida!  Dois dias no Kartódromo Internacional de Nova Odessa e duas vagas para a Mobil Moto4 Latin Cup 2027:  🥇 1ª vaga (100% da in",
-    imagen: "NOTICIAS-IG/Df51G_hE4Xz.jpg",
-    ig: "Df51G_hE4Xz",
-    cuerpo: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Missão cumprida!<br><br>Dois dias no Kartódromo Internacional de Nova Odessa e duas vagas para a Mobil Moto4 Latin Cup 2027:<br><br>🥇 1ª vaga (100% da inscrição 2027): João Moreira Guimarães Teixeira @joaoteixeira_jt14 <br>🥈 2ª vaga (50% da inscrição 2027): Willian Santos de Oliveira @piloto_willian_santos <br><br>Obrigado a todos os pilotos e famílias que vieram até Nova Odessa. O caminho até a MotoGP™ continua!<br><br>Obrigado @mobil.moove @hondamotosbr @kartnovaodessa @pedroventuro_fimla @fim_latinamerica <br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP #SeletivaMoto4 #NovaOdessa #Mobil"
-  },
-  {
-    fecha: "2026-11-17",
-    categoria: "Instagram",
-    titulo: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Dia 1",
-    bajada: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Dia 1  Começou em Nova Odessa! Os pilotos chegaram ao Kartódromo Internacional em busca de uma vaga na Mobil Moto4 Latin Cup 2027, o caminho a",
-    imagen: "NOTICIAS-IG/Df23yPXDW_S.jpg",
-    ig: "Df23yPXDW_S",
-    cuerpo: "🏁 Seletiva Mobil Moto4 Brasil 2027 · Dia 1<br><br>Começou em Nova Odessa! Os pilotos chegaram ao Kartódromo Internacional em busca de uma vaga na Mobil Moto4 Latin Cup 2027, o caminho até a MotoGP™.<br><br>Amanhã é dia de pista. 🔥<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@cbmmotociclismo @hondaracingbr @cesarbarrospiloto @ericgranado @mobil.moove <br>#Moto4LatinCup #RoadToMotoGP #SeletivaMoto4 #NovaOdessa #Mobil"
-  },
-  {
-    fecha: "2026-11-17",
-    categoria: "Instagram",
-    titulo: "Uma temporada decidida nos centésimos. 🏁",
-    bajada: "Uma temporada decidida nos centésimos. 🏁 11 corridas, 5 circuitos, 2 países — e o título se decide em Goiânia, de 4 a 6 de dezembro. O próximo capítulo começa hoje na Seletiva Bra",
-    imagen: "NOTICIAS-IG/Df2W6G6k3GO.jpg",
-    ig: "Df2W6G6k3GO",
-    cuerpo: "Uma temporada decidida nos centésimos. 🏁<br>11 corridas, 5 circuitos, 2 países — e o título se decide em Goiânia, de 4 a 6 de dezembro.<br>O próximo capítulo começa hoje na Seletiva Brasil, em Nova Odessa.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Moto4"
-  },
-  {
     fecha: "2026-11-16",
     categoria: "Instagram",
     titulo: "CAMINO A GOIÂNIA. Santiago Gossa (Argentina) llega a la gran final de la Mobil Moto4 Lat…",
@@ -210,15 +156,6 @@ window.NOTICIAS = [
     imagen: "NOTICIAS-IG/Dfz14wylEWf.jpg",
     ig: "Dfz14wylEWf",
     cuerpo: "CAMINO A GOIÂNIA. Santiago Gossa (Argentina) llega a la gran final de la Mobil Moto4 Latin Cup en el puesto 6 del campeonato, con 92 puntos. Dos carreras por delante para cerrar el año lo más arriba posible.<br>Goiânia · 4-6 dic<br><br>@mobil.moove @roadtomotogp @hondaracingbr @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Moto4"
-  },
-  {
-    fecha: "2026-11-13",
-    categoria: "Instagram",
-    titulo: "🇧🇷 SEU CAMINHO ATÉ A EUROPA COMEÇA EM NOVA ODESSA",
-    bajada: "🇧🇷 SEU CAMINHO ATÉ A EUROPA COMEÇA EM NOVA ODESSA  A Seletiva Brasil dá a vaga na Mobil Moto4 Latin Cup 2027. E quem for campeão da Mobil Moto4 Latin Cup ganha o passe grátis par",
-    imagen: "NOTICIAS-IG/DfswtYjCUvE.jpg",
-    ig: "DfswtYjCUvE",
-    cuerpo: "🇧🇷 SEU CAMINHO ATÉ A EUROPA COMEÇA EM NOVA ODESSA<br><br>A Seletiva Brasil dá a vaga na Mobil Moto4 Latin Cup 2027. E quem for campeão da Mobil Moto4 Latin Cup ganha o passe grátis para correr na Europa com o Team Junior Latin America, com tudo o que precisa para correr.<br><br>É o Road to MotoGP™, o caminho oficial até o Campeonato do Mundo. Murilo Gomes já está nele. A próxima vaga pode ser sua.<br><br>🥇 1ª vaga: inscrição da temporada 2027 100% coberta (US$ 14.500)<br>🥈 2ª vaga: bolsa de 50%<br>📍 17 e 18 de novembro · Kartódromo Internacional de Nova Odessa (SP)<br>✅ Pilotos brasileiros de 14 a 18 anos · participação gratuita na seletiva<br>✈️ Viagens, alimentação e hospedagem por conta de cada piloto<br><br>📅 Inscrições até 15/11, às 23h59 (horário de Brasília)<br>👉 Link na bio<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP"
   },
   {
     fecha: "2026-11-13",
@@ -246,15 +183,6 @@ window.NOTICIAS = [
     imagen: "NOTICIAS-IG/Dfm96xuDxKr.jpg",
     ig: "Dfm96xuDxKr",
     cuerpo: "CAMINO A GOIÂNIA. Murilo Gomes (Brasil) llega a la gran final de la Mobil Moto4 Latin Cup en el puesto 8 del campeonato, con 73 puntos. En casa, en Goiânia, dos carreras por delante para cerrar el año lo más arriba posible.<br>Goiânia · 4-6 dic<br><br>@mobil.moove @roadtomotogp @hondaracingbr @fim_latinamerica<br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Moto4"
-  },
-  {
-    fecha: "2026-11-10",
-    categoria: "Instagram",
-    titulo: "🏁 TEMPORADA 2027 GRÁTIS",
-    bajada: "🏁 TEMPORADA 2027 GRÁTIS  Seletiva da Mobil Moto4 Latin Cup no Brasil · 17 e 18 de novembro · Kartódromo Internacional de Nova Odessa (SP).  🥇 1ª vaga: temporada 2027 grátis (insc",
-    imagen: "NOTICIAS-IG/DflCVGpJVEe.jpg",
-    ig: "DflCVGpJVEe",
-    cuerpo: "🏁 TEMPORADA 2027 GRÁTIS<br><br>Seletiva da Mobil Moto4 Latin Cup no Brasil · 17 e 18 de novembro · Kartódromo Internacional de Nova Odessa (SP).<br><br>🥇 1ª vaga: temporada 2027 grátis (inscrição de US$ 14.500 coberta 100%).<br>🥈 2ª vaga: bolsa de 50%.<br><br>✅ Pilotos brasileiros de 14 a 18 anos, com no máximo 18 anos em 4 de abril de 2027.<br>🏍️ Participação 100% gratuita, com Honda CB 300F Twister para a seletiva.<br>✈️ Viagens, alimentação e hospedagem ficam por conta de cada piloto.<br><br>📅 Inscrições até 15 de novembro (23h59, horário de Brasília) ou até completar 50 pilotos.<br>👉 Link na bio<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br><br>#Moto4LatinCup #RoadToMotoGP"
   },
   {
     fecha: "2026-11-09",
@@ -626,33 +554,6 @@ window.NOTICIAS = [
     cuerpo: "Kensei Matsudaira se quedó con la Carrera 1 en San Nicolás 🏆<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>#Moto4LatinCup #RoadToMotoGP #SanNicolas #CaminoAVillicum"
   },
   {
-    fecha: "2026-08-15",
-    categoria: "Instagram",
-    titulo: "🏁 VOCÊ VAI CORRER NESSA MOTO.",
-    bajada: "🏁 VOCÊ VAI CORRER NESSA MOTO.  Honda NSF250R: 13.000 rpm, 47 cv, só 84 kg. A máquina oficial do Selection Program 2027 da Mobil Moto4 Latin Cup — dentro do Road to MotoGP.  Piloto",
-    imagen: "NOTICIAS-IG/DcEQR5BBnue.jpg",
-    ig: "DcEQR5BBnue",
-    cuerpo: "🏁 VOCÊ VAI CORRER NESSA MOTO.<br><br>Honda NSF250R: 13.000 rpm, 47 cv, só 84 kg. A máquina oficial do Selection Program 2027 da Mobil Moto4 Latin Cup — dentro do Road to MotoGP.<br><br>Pilotos de 14 a 19 anos, de toda a América Latina. Inscrever-se é 100% grátis. 👉 Toque no link da bio para se inscrever.<br><br>#Moto4LatinCup #RoadToMotoGP #NSF250R #MotoGP #Motovelocidade #Brasil"
-  },
-  {
-    fecha: "2026-08-15",
-    categoria: "Instagram",
-    titulo: "🇪🇸 ESPAÑOL",
-    bajada: "🇪🇸 ESPAÑOL 🏁 HOY ABREN LAS POSTULACIONES. El Selection Program 2027 de la Mobil Moto4 Latin Cup ya está en marcha — el camino oficial y directo al MotoGP™, dentro de Road to Mot",
-    imagen: "NOTICIAS-IG/DcD3w6okYM9.jpg",
-    ig: "DcD3w6okYM9",
-    cuerpo: "🇪🇸 ESPAÑOL<br>🏁 HOY ABREN LAS POSTULACIONES. El Selection Program 2027 de la Mobil Moto4 Latin Cup ya está en marcha — el camino oficial y directo al MotoGP™, dentro de Road to MotoGP.<br><br>¿Tienes 14 a 19 años? El campeón no gana un trofeo: gana Europa — subís al Team Junior Latin America (Barcelona) con el 100% de los gastos cubiertos. Los 3 primeros acceden al Selection Event de la Red Bull MotoGP Rookies Cup.<br><br>Temporada completa: Honda NSF250R oficial, neumáticos Pirelli, traje y casco, seguro y licencia FIM, grilla en 4 campeonatos. Postular es 100% gratis.<br><br>👉 Postulá ahora: moto4latincup.lat<br><br>🇬🇧 ENGLISH<br>🏁 APPLICATIONS OPEN TODAY. The 2027 Selection Program of the Mobil Moto4 Latin Cup is live — the official, direct path to MotoGP™, part of Road to MotoGP.<br><br>Are you 14 to 19? The champion doesn't win a trophy: they win Europe — a season with the Team Junior Latin America (Barcelona), 100% of costs covered. Top 3 access the Red Bull MotoGP Rookies Cup Selection Event.<br><br>Full season included: official Honda NSF250R, Pirelli tires, suit and helmet, insurance, FIM license, a 4-championship grid. Applying is 100% free.<br><br>👉 Apply now: moto4latincup.lat<br><br>🇧🇷 PORTUGUÊS<br>🏁 AS INSCRIÇÕES ABREM HOJE. O Selection Program 2027 da Mobil Moto4 Latin Cup já está no ar — o caminho oficial para o MotoGP™, dentro do Road to MotoGP.<br><br>Você tem de 14 a 19 anos? O campeão não ganha um troféu: ganha a Europa — uma temporada no Team Junior Latin America (Barcelona), com 100% dos custos cobertos. Os 3 primeiros acessam o Selection Event da Red Bull MotoGP Rookies Cup.<br><br>Temporada completa: Honda NSF250R oficial, pneus Pirelli, traje e capacete, seguro, licença FIM e grid em 4 campeonatos. Inscrever-se é 100% grátis.<br><br>👉 Inscreva-se: moto4latincup.lat<br><br>#Moto4LatinCup #RoadToMotoGP #SelectionProgram2027 #MotoGP #Latinoamérica"
-  },
-  {
-    fecha: "2026-08-15",
-    categoria: "Instagram",
-    titulo: "🇪🇸 ESPAÑOL",
-    bajada: "🇪🇸 ESPAÑOL 🏁 HOY ABREN LAS POSTULACIONES. El Selection Program 2027 de la Mobil Moto4 Latin Cup ya está en marcha — el camino oficial y directo al MotoGP™, dentro de Road to Mot",
-    imagen: "NOTICIAS-IG/DcDuYAGkRSZ.jpg",
-    ig: "DcDuYAGkRSZ",
-    cuerpo: "🇪🇸 ESPAÑOL<br>🏁 HOY ABREN LAS POSTULACIONES. El Selection Program 2027 de la Mobil Moto4 Latin Cup ya está en marcha — el camino oficial y directo al MotoGP™, dentro de Road to MotoGP.<br><br>¿Tienes 14 a 19 años? El campeón no gana un trofeo: gana Europa — subís al Team Junior Latin America (Barcelona) con el 100% de los gastos cubiertos. Los 3 primeros acceden al Selection Event de la Red Bull MotoGP Rookies Cup.<br><br>Temporada completa: Honda NSF250R oficial, neumáticos Pirelli, traje y casco, seguro y licencia FIM, grilla en 4 campeonatos. Postular es 100% gratis.<br><br>👉 Postulá ahora: moto4latincup.lat<br><br>🇬🇧 ENGLISH<br>🏁 APPLICATIONS OPEN TODAY. The 2027 Selection Program of the Mobil Moto4 Latin Cup is live — the official, direct path to MotoGP™, part of Road to MotoGP.<br><br>Are you 14 to 19? The champion doesn't win a trophy: they win Europe — a season with the Team Junior Latin America (Barcelona), 100% of costs covered. Top 3 access the Red Bull MotoGP Rookies Cup Selection Event.<br><br>Full season included: official Honda NSF250R, Pirelli tires, suit and helmet, insurance, FIM license, a 4-championship grid. Applying is 100% free.<br><br>👉 Apply now: moto4latincup.lat<br><br>🇧🇷 PORTUGUÊS<br>🏁 AS INSCRIÇÕES ABREM HOJE. O Selection Program 2027 da Mobil Moto4 Latin Cup já está no ar — o caminho oficial para o MotoGP™, dentro do Road to MotoGP.<br><br>Você tem de 14 a 19 anos? O campeão não ganha um troféu: ganha a Europa — uma temporada no Team Junior Latin America (Barcelona), com 100% dos custos cobertos. Os 3 primeiros acessam o Selection Event da Red Bull MotoGP Rookies Cup.<br><br>Temporada completa: Honda NSF250R oficial, pneus Pirelli, traje e capacete, seguro, licença FIM e grid em 4 campeonatos. Inscrever-se é 100% grátis.<br><br>👉 Inscreva-se: moto4latincup.lat<br><br>#Moto4LatinCup #RoadToMotoGP #SelectionProgram2027 #MotoGP #Latinoamérica"
-  },
-  {
     fecha: "2026-08-14",
     categoria: "Instagram",
     titulo: "Así se corre en la Mobil Moto4 Latin Cup 🔥 San Nicolás, Ronda 4-5-6.",
@@ -678,15 +579,6 @@ window.NOTICIAS = [
     imagen: "NOTICIAS-IG/Db9GVzckgbL.jpg",
     ig: "Db9GVzckgbL",
     cuerpo: "16 pilotos. 10 países. Una sola categoría: Mobil Moto4 Latin Cup 🏁 Así llegó el plantel a San Nicolás.<br><br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>#Moto4LatinCup #RoadToMotoGP #SanNicolas #CaminoAVillicum"
-  },
-  {
-    fecha: "2026-08-12",
-    categoria: "Instagram",
-    titulo: "🏁 GUARDÁ ESTA FECHA. El 15 de agosto se abren las postulaciones al Selection Program 20…",
-    bajada: "🏁 GUARDÁ ESTA FECHA. El 15 de agosto se abren las postulaciones al Selection Program 2027 de la Mobil Moto4 Latin Cup — el camino oficial y directo al MotoGP™, dentro del programa",
-    imagen: "NOTICIAS-IG/Db8o665Nk7H.jpg",
-    ig: "Db8o665Nk7H",
-    cuerpo: "🏁 GUARDÁ ESTA FECHA. El 15 de agosto se abren las postulaciones al Selection Program 2027 de la Mobil Moto4 Latin Cup — el camino oficial y directo al MotoGP™, dentro del programa Road to MotoGP.<br><br>¿Sos piloto de 14 a 19 años en cualquier país de Latinoamérica? Esta es tu chance de subir a una Honda NSF250R oficial y pelear por un lugar en el Team Junior Latin America, con base en Barcelona — si ganás la temporada, corrés en Europa con el 100% de los gastos del equipo cubiertos.<br><br>📅 15 de agosto — abren las postulaciones<br>🌎 Toda Latinoamérica<br>🏍️ 14 a 19 años<br><br>Guardá este post y activá las notificaciones de @moto4latin para no perderte el día que se abre el link. Etiquetá a un piloto que tenga que verlo.<br><br>👉 Más información: moto4latincup.lat<br><br>#Moto4LatinCup #RoadToMotoGP #SelectionProgram2027 #MotoGP #Motociclismo #Latinoamérica"
   },
   {
     fecha: "2026-08-11",
@@ -941,15 +833,6 @@ window.NOTICIAS = [
     cuerpo: "🇬🇧<br>See you in San Juan. 🇦🇷🏍️<br>The journey continues at the next stop on the Road to MotoGP™️.<br>📍 San Juan, Argentina<br>📅 September 4–6, 2026<br>🏁 Rounds 7 & 8<br>A new challenge awaits. The same Honda NSF250R. The same opportunity. The next step starts here.<br><br>🇪🇸<br>Nos vemos en San Juan. 🇦🇷🏍️<br>El camino continúa con una nueva parada rumbo a MotoGP™️.<br>📍 San Juan, Argentina<br>📅 4 al 6 de septiembre de 2026<br>🏁 Rounds 7 y 8<br>Un nuevo desafío nos espera. La misma Honda NSF250R. La misma oportunidad. El siguiente paso comienza aquí.<br><br>🇧🇷<br>Nos vemos em San Juan. 🇦🇷🏍️<br>A jornada continua com a próxima etapa rumo ao MotoGP™️.<br>📍 San Juan, Argentina<br>📅 4 a 6 de setembro de 2026<br>🏁 Rounds 7 e 8<br>Um novo desafio nos espera. A mesma Honda NSF250R. A mesma oportunidade. O próximo passo começa aqui."
   },
   {
-    fecha: "2026-07-21",
-    categoria: "Instagram",
-    titulo: "🇬🇧",
-    bajada: "🇬🇧 🏁 A special invitation from David Alonso. David Alonso is proof that dreams can become reality. Every great journey starts with a first step.  📅 Pre-registrations for the Mo",
-    imagen: "NOTICIAS-IG/DbD6CRXR4As.jpg",
-    ig: "DbD6CRXR4As",
-    cuerpo: "🇬🇧<br>🏁 A special invitation from David Alonso.<br>David Alonso is proof that dreams can become reality. Every great journey starts with a first step.<br><br>📅 Pre-registrations for the Moto4 Latin Cup 2027 open on August 15.<br>If you dream of taking your first step on the Road to MotoGP™️, this is your opportunity.<br>🌐 Find all the information on our official website.<br>www.moto4latincup.lat<br>🔗 Link in bio.<br><br>🇪🇸<br>🏁 Una invitación especial de David Alonso.<br>David Alonso es la prueba de que los sueños pueden hacerse realidad. Todo gran camino comienza con un primer paso.<br>📅 Las preinscripciones para la Moto4 Latin Cup 2027 comienzan el 15 de agosto.<br>Si sueñas con dar tu primer paso hacia el Road to MotoGP™️, esta es tu oportunidad.<br>🌐 Conoce toda la información en nuestro sitio web oficial.<br>www.moto4latincup.lat<br>🔗 Link en la bio.<br><br>🇧🇷<br>🏁 Um convite especial de David Alonso.<br>David Alonso é a prova de que os sonhos podem se tornar realidade. Toda grande jornada começa com o primeiro passo.<br>📅 As pré-inscrições para a Moto4 Latin Cup 2027 começam em 15 de agosto.<br>Se você sonha em dar o primeiro passo rumo ao Road to MotoGP™️, esta é a sua oportunidade.<br>🌐 Encontre todas as informações em nosso site oficial.<br>www.moto4latincup.lat<br>🔗 Link na bio."
-  },
-  {
     fecha: "2026-06-21",
     categoria: "Instagram",
     titulo: "🇬🇧 RACE 2 WINNER – SAN NICOLÁS 🏁",
@@ -995,15 +878,6 @@ window.NOTICIAS = [
     cuerpo: "Feel the speed. Live the future. 🏁🏍️<br>🇬🇧 Ready for the next round?<br><br>Vive la velocidad. Vive el futuro. 🏁🏍️<br>🇪🇸 ¿Listos para la próxima carrera?<br><br>Sinta a velocidade. Viva o futuro. 🏁🏍️<br>🇧🇷 Prontos para a próxima etapa?"
   },
 
-  {
-    fecha: "2026-07-19",
-    categoria: "Selección 2027",
-    titulo: "Diego Moreira invita a postular: las inscripciones 2027 abren el 15 de agosto",
-    bajada: "El piloto Diego Moreira dejó un mensaje para los jóvenes talentos: el camino al Road to MotoGP arranca pronto y las postulaciones a la Mobil Moto4 Latin Cup 2027 abren el 15 de agosto.",
-    imagen: "",
-    ig: "Da-av7_RRsn",
-    cuerpo: "El piloto <b>Diego Moreira</b> dejó un mensaje para los jóvenes que sueñan con dar su primer paso en el <b>Road to MotoGP</b>: la Mobil Moto4 Latin Cup 2027 se acerca y las <b>postulaciones abren el 15 de agosto</b>.<br><br>Los interesados podrán completar su preinscripción al Selection Program 2027 en la sección Postular del sitio oficial. La Selectiva de noviembre define la grilla de la próxima temporada del campeonato oficial FIM Latin America de la categoría Moto4.<br><br>\"Si sueñas con dar tu primer paso en el Road to MotoGP, esta es tu oportunidad\", invita Moreira."
-  },
 
   {
     fecha: "2026-03-01",
@@ -1032,14 +906,6 @@ window.NOTICIAS = [
     cuerpo: "El Campeonato Moto4 Latin Cup, del programa Road to MotoGP, corrió sus fechas 4, 5 y 6 en el Autódromo “Juan María Traverso” de San Nicolás de los Arroyos, Buenos Aires, Argentina. En las tres competencias disputadas entre el sábado 20 y el domingo 21 de junio hubo tres vencedores diferentes.<br><br>En la competencia del sábado ganó por primera vez el norteamericano <b>Kensei Matsudaira</b>. El palestino Mahdi Salem logró el 2° puesto y el subcampeón 2025, el argentino Santiago Gossa, alcanzó el 3° lugar y su primer podio del año. Esta carrera correspondía a la fecha pendiente de Goiânia.<br><img src=\"PRESENTACION/podio_mat.jpg\" style=\"width:100%;border-radius:12px;margin:14px 0\" alt=\"Podio del sábado en San Nicolás\"><br>El domingo se disputaron las dos finales de las rondas 5 y 6. En la primera, del mediodía, la lucha fue entre seis pilotos y la victoria — segunda del año — fue para el nicaragüense <b>Andoni Domínguez</b>. Kensei Matsudaira fue segundo y nuevamente el palestino Mahdi Salem subió al podio en tercer lugar. En esta final fueron al suelo sin consecuencias Murilo Gomes, el poleman, y el ecuatoriano líder del campeonato Alberto Enríquez.<br><img src=\"PRESENTACION/podio_andoni.jpg\" style=\"width:100%;border-radius:12px;margin:14px 0\" alt=\"Podio de la ronda 5\"><br>En la carrera de la tarde fueron ocho los pilotos que pelearon por la victoria y terminaron dentro del segundo en la bajada de la bandera de cuadros. La revancha fue para <b>Alberto Enríquez</b>, que no había podido sumar en la final anterior y fue 4° en la del sábado: tercer triunfo del año para el piloto de Ecuador, que había ganado las dos de Interlagos. Se volvieron a subir al podio Kensei Matsudaira y Mahdi Salem.<br><img src=\"PRESENTACION/podio_alberto.jpg\" style=\"width:100%;border-radius:12px;margin:14px 0\" alt=\"Alberto Enríquez gana la ronda 6\"><br>Los argentinos tuvieron un avance importante en pista. La única ausencia fue la de Lorenzo Tiberi, lesionado el viernes en entrenamientos (fractura expuesta del dedo meñique de la mano derecha), lamentablemente fuera de competencia por el resto del fin de semana. Santiago Gossa completó las tres carreras: podio de P3, P5 y P7 para el cordobés. Por su parte, Santiago Vogel fue al suelo en la del sábado y el domingo cambió caída por dos finales en el pelotón de punta: P6 y P8 para el piloto de Puerto Rico, Misiones.<br><br>La próxima doble fecha será del 4 al 6 de septiembre en San Juan Villicum, Argentina.<br><br><b>Campeonato (6 de 12) – Top 5</b><br>1. Kensei Matsudaira (USA) – 113<br>2. Alberto Enríquez (ECU) – 94,5<br>3. Andoni Domínguez (NIC) – 78,5<br>4. Mahdi Salem (PLE) – 73,5<br>5. Ulises Weyrauch (PUR) – 56,5"
   },
 
-  {
-    fecha: "2026-06-15",
-    categoria: "Selección 2027",
-    titulo: "Se abre la postulación para el Selection Program 2027",
-    bajada: "Los pilotos de 14 a 18 años de toda Latinoamérica ya pueden postular a la Selectiva de noviembre que define la grilla 2027.",
-    imagen: "",
-    cuerpo: "La Mobil Moto4 Latin Cup abre su proceso de postulación para la temporada 2027. Los pilotos interesados pueden completar el formulario en la sección Postular del sitio oficial. <br><br>La Selectiva se realizará en noviembre de 2026 y de allí saldrá la grilla de la próxima temporada del campeonato oficial FIM Latin America de la categoría Moto4."
-  },
 
   {
     fecha: "2026-04-12",

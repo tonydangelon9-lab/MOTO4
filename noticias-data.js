@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-07",
+    categoria: "Instagram",
+    titulo: "ASÍ SE VIVIÓ LA ÚLTIMA FECHA DEL CAMPEONATO 🏁",
+    bajada: "ASÍ SE VIVIÓ LA ÚLTIMA FECHA DEL CAMPEONATO 🏁 Goiânia cerró la temporada 2026 de la Mobil Moto4 Latin Cup con una Carrera 2 decidida por milésimas y el podio de los campeones: Alb",
+    imagen: "NOTICIAS-IG/DgpO-H3CQd0.jpg",
+    ig: "DgpO-H3CQd0",
+    cuerpo: "ASÍ SE VIVIÓ LA ÚLTIMA FECHA DEL CAMPEONATO 🏁<br>Goiânia cerró la temporada 2026 de la Mobil Moto4 Latin Cup con una Carrera 2 decidida por milésimas y el podio de los campeones: Alberto Enriquez, campeón 2026, junto a Kensei Matsudaira y Andoni Dominguez.<br><br>🇬🇧 THE FINAL ROUND, AS IT HAPPENED 🏁<br>Goiânia closed the 2026 Mobil Moto4 Latin Cup season with a Race 2 decided by thousandths and the championship podium: 2026 champion Alberto Enriquez, alongside Kensei Matsudaira and Andoni Dominguez.<br><br>📸 2soulphoto<br>🤝 Mobil · Honda · Pirelli · SMK Helmets · Aquiles · Impovar · Revemar · FIM Latin America<br>@mobil.moove @hondamotosbr @hondaracingbr @pirellimoto @smkhelmets @aquiles_suit @impovar.cl @fim_latinamerica @roadtomotogp<br><br>#Moto4LatinCup #MobilMoto4LatinCup #RoadToMotoGP #Goiania"
+  },
+  {
     fecha: "2026-12-06",
     categoria: "Instagram",
     titulo: "CARRERA 2 · GOIÂNIA 🏁",

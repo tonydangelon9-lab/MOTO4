@@ -10,6 +10,17 @@
 (function(){
 var D = {
 
+/* Portada Campeón 2026 y ranking final (07-dic-2026) */
+"Temporada 2026":{en:"2026 Season",pt:"Temporada 2026"},
+"Campeón":{en:"Champion",pt:"Campeão"},
+"🇪🇨 Ecuador":{en:"🇪🇨 Ecuador",pt:"🇪🇨 Equador"},
+"Campeón de la Mobil Moto4 Latin Cup 2026. Aseguró el título en Goiânia el 5 de diciembre, con una carrera por delante.":{en:"2026 Mobil Moto4 Latin Cup champion. He sealed the title in Goiânia on December 5, with one race to go.",pt:"Campeão da Mobil Moto4 Latin Cup 2026. Garantiu o título em Goiânia em 5 de dezembro, com uma corrida de antecedência."},
+"Ver ranking 2026":{en:"See 2026 standings",pt:"Ver ranking 2026"},
+"Noticias de la final":{en:"News from the final",pt:"Notícias da final"},
+"La final de Goiânia y toda la temporada.":{en:"The Goiânia final and the whole season.",pt:"A final de Goiânia e toda a temporada."},
+"Clasificación general final de la temporada.":{en:"Final overall standings of the season.",pt:"Classificação geral final da temporada."},
+"Clase Moto4 · Honda · Fuente oficial FIM Latin America · Clasificación final tras las Rondas 12-13 · Goiânia, 6 de diciembre de 2026.":{en:"Moto4 class · Honda · Official FIM Latin America source · Final standings after Rounds 12-13 · Goiânia, December 6, 2026.",pt:"Categoria Moto4 · Honda · Fonte oficial FIM Latin America · Classificação final após as Etapas 12-13 · Goiânia, 6 de dezembro de 2026."},
+
 /* Seletiva Brasil 2027 - home page (25-oct-2026) */
 "Seletiva Brasil":{en:"Seletiva Brasil",pt:"Seletiva Brasil"},
 "Seletiva Brasil · 2 cupos":{en:"Seletiva Brasil · 2 spots",pt:"Seletiva Brasil · 2 vagas"},

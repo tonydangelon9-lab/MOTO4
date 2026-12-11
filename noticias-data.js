@@ -17,6 +17,15 @@ window.NOTICIAS = [
     fecha: "2026-12-11",
     categoria: "Instagram",
     titulo: "LA BATALLA DE GOIÂNIA 🏁",
+    bajada: "LA BATALLA DE GOIÂNIA 🏁 Rueda a rueda en Goiânia.  🇬🇧 THE BATTLE OF GOIÂNIA 🏁 Wheel to wheel in Goiânia.  @andonidominguez34 @pilotomurilogomes  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/Dg0xZwbFRHG.jpg",
+    ig: "Dg0xZwbFRHG",
+    cuerpo: "LA BATALLA DE GOIÂNIA 🏁<br>Rueda a rueda en Goiânia.<br><br>🇬🇧 THE BATTLE OF GOIÂNIA 🏁<br>Wheel to wheel in Goiânia.<br><br>@andonidominguez34 @pilotomurilogomes<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
+    fecha: "2026-12-11",
+    categoria: "Instagram",
+    titulo: "LA BATALLA DE GOIÂNIA 🏁",
     bajada: "LA BATALLA DE GOIÂNIA 🏁 Nadie afloja.  🇬🇧 THE BATTLE OF GOIÂNIA 🏁 Nobody backs off.  @kensei74racing @andonidominguez34  #RoadToMotoGP #Moto4LatinCup",
     imagen: "NOTICIAS-IG/Dgznk5zlGj8.jpg",
     ig: "Dgznk5zlGj8",

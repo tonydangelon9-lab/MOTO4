@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-15",
+    categoria: "Instagram",
+    titulo: "LA BATALLA DE GOIÂNIA 🏁",
+    bajada: "LA BATALLA DE GOIÂNIA 🏁 Todos buscando el hueco.  🇬🇧 THE BATTLE OF GOIÂNIA 🏁 Everyone looking for a gap.  @ulises_w_64 @kensei74racing  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/Dg_ElBkIezg.jpg",
+    ig: "Dg_ElBkIezg",
+    cuerpo: "LA BATALLA DE GOIÂNIA 🏁<br>Todos buscando el hueco.<br><br>🇬🇧 THE BATTLE OF GOIÂNIA 🏁<br>Everyone looking for a gap.<br><br>@ulises_w_64 @kensei74racing<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-14",
     categoria: "Instagram",
     titulo: "LA BATALLA DE GOIÂNIA 🏁",

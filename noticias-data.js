@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-16",
+    categoria: "Instagram",
+    titulo: "LA PREVIA 🏁",
+    bajada: "LA PREVIA 🏁 En el pit lane de Goiânia, a punto de salir a pista.  🇬🇧 THE BUILD-UP 🏁 In the Goiânia pit lane, about to head out on track.  @ulises_w_64  #RoadToMotoGP #Moto4Lati",
+    imagen: "NOTICIAS-IG/DhBpXh5kQVa.jpg",
+    ig: "DhBpXh5kQVa",
+    cuerpo: "LA PREVIA 🏁<br>En el pit lane de Goiânia, a punto de salir a pista.<br><br>🇬🇧 THE BUILD-UP 🏁<br>In the Goiânia pit lane, about to head out on track.<br><br>@ulises_w_64<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-15",
     categoria: "Instagram",
     titulo: "LA BATALLA DE GOIÂNIA 🏁",

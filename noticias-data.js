@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-19",
+    categoria: "Instagram",
+    titulo: "LA MOTO: HONDA NSF250R MOBIL 🏁",
+    bajada: "LA MOTO: HONDA NSF250R MOBIL 🏁 La Honda NSF250R con los colores de Mobil, a fondo en Goiânia.  🇬🇧 THE BIKE: HONDA NSF250R MOBIL 🏁 The Honda NSF250R in Mobil colours, flat out i",
+    imagen: "NOTICIAS-IG/DhJXwHiCYvQ.jpg",
+    ig: "DhJXwHiCYvQ",
+    cuerpo: "LA MOTO: HONDA NSF250R MOBIL 🏁<br>La Honda NSF250R con los colores de Mobil, a fondo en Goiânia.<br><br>🇬🇧 THE BIKE: HONDA NSF250R MOBIL 🏁<br>The Honda NSF250R in Mobil colours, flat out in Goiânia.<br><br>@albertoenriquez26<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-16",
     categoria: "Instagram",
     titulo: "LA PREVIA 🏁",

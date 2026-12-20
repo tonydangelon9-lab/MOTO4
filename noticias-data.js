@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-20",
+    categoria: "Instagram",
+    titulo: "EL CAMPEÓN 2026 🏁",
+    bajada: "EL CAMPEÓN 2026 🏁 Alberto Enriquez, campeón 2026 de la Mobil Moto4 Latin Cup.  🇬🇧 THE 2026 CHAMPION 🏁 Alberto Enriquez, 2026 Mobil Moto4 Latin Cup champion.  @albertoenriquez26",
+    imagen: "NOTICIAS-IG/DhL8i5bF6f6.jpg",
+    ig: "DhL8i5bF6f6",
+    cuerpo: "EL CAMPEÓN 2026 🏁<br>Alberto Enriquez, campeón 2026 de la Mobil Moto4 Latin Cup.<br><br>🇬🇧 THE 2026 CHAMPION 🏁<br>Alberto Enriquez, 2026 Mobil Moto4 Latin Cup champion.<br><br>@albertoenriquez26<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-19",
     categoria: "Instagram",
     titulo: "LA MOTO: HONDA NSF250R MOBIL 🏁",

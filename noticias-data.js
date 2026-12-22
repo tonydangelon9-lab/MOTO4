@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-22",
+    categoria: "Instagram",
+    titulo: "SE VIENE 2027 🏁",
+    bajada: "SE VIENE 2027 🏁 Muy pronto te presentamos a los pilotos de la Mobil Moto4 Latin Cup 2027. Activa las notificaciones.  🇬🇧 2027 IS COMING 🏁 Coming soon: the 2027 Mobil Moto4 Lati",
+    imagen: "NOTICIAS-IG/DhRGJKbmOho.jpg",
+    ig: "DhRGJKbmOho",
+    cuerpo: "SE VIENE 2027 🏁<br>Muy pronto te presentamos a los pilotos de la Mobil Moto4 Latin Cup 2027. Activa las notificaciones.<br><br>🇬🇧 2027 IS COMING 🏁<br>Coming soon: the 2027 Mobil Moto4 Latin Cup riders. Turn on notifications.<br><br>@ulises_w_64<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-20",
     categoria: "Instagram",
     titulo: "EL CAMPEÓN 2026 🏁",

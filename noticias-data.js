@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-23",
+    categoria: "Instagram",
+    titulo: "PILOTOS 2026: KENSEI MATSUDAIRA 🏁",
+    bajada: "PILOTOS 2026: KENSEI MATSUDAIRA 🏁 #74 en la Mobil Moto4 Latin Cup.  🇬🇧 2026 RIDERS: KENSEI MATSUDAIRA 🏁 #74 in the Mobil Moto4 Latin Cup.  @kensei74racing  #RoadToMotoGP #Moto4",
+    imagen: "NOTICIAS-IG/DhTq7wCCQv-.jpg",
+    ig: "DhTq7wCCQv-",
+    cuerpo: "PILOTOS 2026: KENSEI MATSUDAIRA 🏁<br>#74 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: KENSEI MATSUDAIRA 🏁<br>#74 in the Mobil Moto4 Latin Cup.<br><br>@kensei74racing<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-22",
     categoria: "Instagram",
     titulo: "SE VIENE 2027 🏁",

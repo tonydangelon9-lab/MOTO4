@@ -16,6 +16,15 @@ window.NOTICIAS = [
   {
     fecha: "2026-12-24",
     categoria: "Instagram",
+    titulo: "PILOTOS 2026: ANDONI DOMÍNGUEZ 🏁",
+    bajada: "PILOTOS 2026: ANDONI DOMÍNGUEZ 🏁 #34 en la Mobil Moto4 Latin Cup.  🇬🇧 2026 RIDERS: ANDONI DOMÍNGUEZ 🏁 #34 in the Mobil Moto4 Latin Cup.  @andonidominguez34  #RoadToMotoGP #Moto",
+    imagen: "NOTICIAS-IG/DhWPugqGhxK.jpg",
+    ig: "DhWPugqGhxK",
+    cuerpo: "PILOTOS 2026: ANDONI DOMÍNGUEZ 🏁<br>#34 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: ANDONI DOMÍNGUEZ 🏁<br>#34 in the Mobil Moto4 Latin Cup.<br><br>@andonidominguez34<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
+    fecha: "2026-12-24",
+    categoria: "Instagram",
     titulo: "PILOTOS 2027 🏁",
     bajada: "PILOTOS 2027 🏁 Ellos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027, de 10 países. Nos vemos en Goiânia, del 2 al 4 de abril.  🇬🇧 2027 RIDERS 🏁 Meet the 17 riders of the 2",
     imagen: "NOTICIAS-IG/DhVfqMEG288.jpg",

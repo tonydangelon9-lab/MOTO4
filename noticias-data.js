@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-24",
+    categoria: "Instagram",
+    titulo: "PILOTOS 2027 🏁",
+    bajada: "PILOTOS 2027 🏁 Ellos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027, de 10 países. Nos vemos en Goiânia, del 2 al 4 de abril.  🇬🇧 2027 RIDERS 🏁 Meet the 17 riders of the 2",
+    imagen: "NOTICIAS-IG/DhVfqMEG288.jpg",
+    ig: "DhVfqMEG288",
+    cuerpo: "PILOTOS 2027 🏁<br>Ellos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027, de 10 países. Nos vemos en Goiânia, del 2 al 4 de abril.<br><br>🇬🇧 2027 RIDERS 🏁<br>Meet the 17 riders of the 2027 Mobil Moto4 Latin Cup, from 10 countries. See you in Goiânia, 2–4 April.<br><br>@kensei74racing @pilotomurilogomes @fnaranjo13 @diego.medina.8 @teamcolombia_24 @josepe_33 @sbastian100l @louis__coulom_20 @kellerfarfan13 @piloto_willian_santos @joaoteixeira_jt14 @lyammrios517 @guepardo_olivo15 @olicuevas33py @pedroventuro_fimla<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-23",
     categoria: "Instagram",
     titulo: "PILOTOS 2026: KENSEI MATSUDAIRA 🏁",

@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-25",
+    categoria: "Instagram",
+    titulo: "FELIZ NAVIDAD 🏁",
+    bajada: "FELIZ NAVIDAD 🏁 Felices fiestas a toda la familia de la Mobil Moto4 Latin Cup.  🇬🇧 MERRY CHRISTMAS 🏁 Happy holidays to the whole Mobil Moto4 Latin Cup family.  @albertoenriquez",
+    imagen: "NOTICIAS-IG/DhY0hXQJRdc.jpg",
+    ig: "DhY0hXQJRdc",
+    cuerpo: "FELIZ NAVIDAD 🏁<br>Felices fiestas a toda la familia de la Mobil Moto4 Latin Cup.<br><br>🇬🇧 MERRY CHRISTMAS 🏁<br>Happy holidays to the whole Mobil Moto4 Latin Cup family.<br><br>@albertoenriquez26<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-24",
     categoria: "Instagram",
     titulo: "PILOTOS 2026: ANDONI DOMÍNGUEZ 🏁",

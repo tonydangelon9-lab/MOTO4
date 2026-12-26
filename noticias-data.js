@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-26",
+    categoria: "Instagram",
+    titulo: "CUERPO A CUERPO 🏁",
+    bajada: "CUERPO A CUERPO 🏁 Así se corrió la final de Goiânia.  🇬🇧 SIDE BY SIDE 🏁 This is how the Goiânia final was raced.  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/DhbRRFVDhYi.jpg",
+    ig: "DhbRRFVDhYi",
+    cuerpo: "CUERPO A CUERPO 🏁<br>Así se corrió la final de Goiânia.<br><br>🇬🇧 SIDE BY SIDE 🏁<br>This is how the Goiânia final was raced.<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-25",
     categoria: "Instagram",
     titulo: "FELIZ NAVIDAD 🏁",

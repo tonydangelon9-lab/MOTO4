@@ -298,6 +298,9 @@ fbq("track","PageView");
   document.addEventListener("keydown",function(e){ if(e.key==="Escape") cerrar(); });
 
   render();
+  /* Enlace directo a una noticia: noticias.html?n=<codigo ig> */
+  var dn=new URLSearchParams(location.search).get("n");
+  if(dn) news.some(function(n){ if(n.ig===dn){ abrir(n); return true; } });
 })();
 </script>
 

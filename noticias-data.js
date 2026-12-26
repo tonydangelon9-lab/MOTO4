@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-26",
+    categoria: "Campeonato",
+    titulo: "Estos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027",
+    bajada: "La grilla 2027 reúne a 17 pilotos de 10 países. La temporada empieza en Goiânia, del 2 al 4 de abril.",
+    imagen: "NOTICIAS-IG/DhVfqMEG288.jpg",
+    ig: "DhVfqMEG288",
+    cuerpo: "La Mobil Moto4 Latin Cup ya tiene a sus pilotos para la temporada 2027: 17 pilotos de 10 países.<br><br>🇦🇷 <b>Argentina</b>: Santiago Gossa (16)<br>🇧🇷 <b>Brasil</b>: João Teixeira (16), Murilo Gomes (16), Willian Santos de Oliveira (16)<br>🇨🇴 <b>Colombia</b>: Jhon López (17), Keller Farfán (14), Lyam Ríos (15)<br>🇨🇷 <b>Costa Rica</b>: Franco Naranjo (17)<br>🇪🇨 <b>Ecuador</b>: Sebastián López (16)<br>🇪🇸 <b>España</b>: José Pérez (16)<br>🇺🇸 <b>Estados Unidos</b>: Kensei Matsudaira (16)<br>🇫🇷 <b>Francia</b>: Louis Coulom (15)<br>🇲🇽 <b>México</b>: Diego Medina (15), Gael Olivo (17), Ian Ceja (20), Santiago Vega (15)<br>🇵🇾 <b>Paraguay</b>: Oliver Cuevas (15)<br><br>Nos vemos en Goiânia, del 2 al 4 de abril.<br><br><i>Entre paréntesis, la edad de cada piloto al 2 de abril de 2027.</i>"
+  },
+  {
     fecha: "2026-12-25",
     categoria: "Instagram",
     titulo: "FELIZ NAVIDAD 🏁",
@@ -30,15 +39,6 @@ window.NOTICIAS = [
     imagen: "NOTICIAS-IG/DhWPugqGhxK.jpg",
     ig: "DhWPugqGhxK",
     cuerpo: "PILOTOS 2026: ANDONI DOMÍNGUEZ 🏁<br>#34 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: ANDONI DOMÍNGUEZ 🏁<br>#34 in the Mobil Moto4 Latin Cup.<br><br>@andonidominguez34<br><br>#RoadToMotoGP #Moto4LatinCup"
-  },
-  {
-    fecha: "2026-12-24",
-    categoria: "Instagram",
-    titulo: "PILOTOS 2027 🏁",
-    bajada: "PILOTOS 2027 🏁 Ellos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027, de 10 países. Nos vemos en Goiânia, del 2 al 4 de abril.  🇬🇧 2027 RIDERS 🏁 Meet the 17 riders of the 2",
-    imagen: "NOTICIAS-IG/DhVfqMEG288.jpg",
-    ig: "DhVfqMEG288",
-    cuerpo: "PILOTOS 2027 🏁<br>Ellos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027, de 10 países. Nos vemos en Goiânia, del 2 al 4 de abril.<br><br>🇬🇧 2027 RIDERS 🏁<br>Meet the 17 riders of the 2027 Mobil Moto4 Latin Cup, from 10 countries. See you in Goiânia, 2–4 April.<br><br>@kensei74racing @pilotomurilogomes @fnaranjo13 @diego.medina.8 @teamcolombia_24 @josepe_33 @sbastian100l @louis__coulom_20 @kellerfarfan13 @piloto_willian_santos @joaoteixeira_jt14 @lyammrios517 @guepardo_olivo15 @olicuevas33py @pedroventuro_fimla<br><br>#RoadToMotoGP #Moto4LatinCup"
   },
   {
     fecha: "2026-12-23",

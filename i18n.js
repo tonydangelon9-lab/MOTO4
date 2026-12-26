@@ -10,6 +10,26 @@
 (function(){
 var D = {
 
+/* Portada y noticia Pilotos 2027 (26-dic-2026) */
+"Temporada 2027":{en:"2027 Season",pt:"Temporada 2027"},
+"17 pilotos · 10 países":{en:"17 riders · 10 countries",pt:"17 pilotos · 10 países"},
+"Ellos son los pilotos de la Mobil Moto4 Latin Cup 2027. Nos vemos en Goiânia, del 2 al 4 de abril.":{en:"Meet the riders of the 2027 Mobil Moto4 Latin Cup. See you in Goiânia, April 2-4.",pt:"Estes são os pilotos da Mobil Moto4 Latin Cup 2027. Nos vemos em Goiânia, de 2 a 4 de abril."},
+"Ver la noticia":{en:"Read the news",pt:"Ver a notícia"},
+"La grilla 2026: 16 talentos.":{en:"The 2026 grid: 16 talents.",pt:"O grid 2026: 16 talentos."},
+"Los pilotos 2027 y toda la temporada 2026.":{en:"The 2027 riders and the whole 2026 season.",pt:"Os pilotos 2027 e toda a temporada 2026."},
+"Estos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027":{en:"Meet the 17 riders of the 2027 Mobil Moto4 Latin Cup",pt:"Estes são os 17 pilotos da Mobil Moto4 Latin Cup 2027"},
+"La grilla 2027 reúne a 17 pilotos de 10 países. La temporada empieza en Goiânia, del 2 al 4 de abril.":{en:"The 2027 grid brings together 17 riders from 10 countries. The season starts in Goiânia, April 2-4.",pt:"O grid 2027 reúne 17 pilotos de 10 países. A temporada começa em Goiânia, de 2 a 4 de abril."},
+"La Mobil Moto4 Latin Cup ya tiene a sus pilotos para la temporada 2027: 17 pilotos de 10 países.":{en:"The Mobil Moto4 Latin Cup has its riders for the 2027 season: 17 riders from 10 countries.",pt:"A Mobil Moto4 Latin Cup já tem seus pilotos para a temporada 2027: 17 pilotos de 10 países."},
+"Nos vemos en Goiânia, del 2 al 4 de abril.":{en:"See you in Goiânia, April 2-4.",pt:"Nos vemos em Goiânia, de 2 a 4 de abril."},
+"Entre paréntesis, la edad de cada piloto al 2 de abril de 2027.":{en:"In brackets, each rider's age on April 2, 2027.",pt:"Entre parênteses, a idade de cada piloto em 2 de abril de 2027."},
+"Argentina":{en:"Argentina",pt:"Argentina"},
+"Colombia":{en:"Colombia",pt:"Colômbia"},
+"Costa Rica":{en:"Costa Rica",pt:"Costa Rica"},
+"Ecuador":{en:"Ecuador",pt:"Equador"},
+"España":{en:"Spain",pt:"Espanha"},
+"Francia":{en:"France",pt:"França"},
+"Paraguay":{en:"Paraguay",pt:"Paraguai"},
+
 /* Portada Campeón 2026 y ranking final (07-dic-2026) */
 "Temporada 2026":{en:"2026 Season",pt:"Temporada 2026"},
 "Campeón":{en:"Champion",pt:"Campeão"},

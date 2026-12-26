@@ -9,6 +9,11 @@
    ============================================================ */
 (function(){
 var D = {
+"Ranking 2025":{en:"2025 Standings",pt:"Ranking 2025"},
+"Campeón 2026":{en:"2026 Champion",pt:"Campeão 2026"},
+"Campeón 2025":{en:"2025 Champion",pt:"Campeão 2025"},
+"Los 10 primeros de la clasificación final de la temporada 2025.":{en:"Top 10 of the final 2025 season standings.",pt:"Os 10 primeiros da classificação final da temporada 2025."},
+"Temporada 2025 · Clasificación final publicada por @moto4latin · San Juan Villicum, 16 de noviembre de 2025.":{en:"2025 season · Final standings published by @moto4latin · San Juan Villicum, November 16, 2025.",pt:"Temporada 2025 · Classificação final publicada por @moto4latin · San Juan Villicum, 16 de novembro de 2025."},
 
 /* Ranking 2027 (26-dic-2026) */
 "Ranking":{en:"Standings",pt:"Ranking"},

@@ -1,10 +1,6 @@
-/* =====================================================  },
-  {
-    fecha: "2026-12-26",
+/* ============================================================
    NOTICIAS — Mobil Moto4 Latin Cup
-   =====================================================  },
-  {
-    fecha: "2026-12-26",
+   ============================================================
    CÓMO AGREGAR UNA NOTICIA (desde GitHub web, botón del lápiz):
    1. Copia un bloque completo { ... }, del { al },
    2. Pégalo ARRIBA del primero (la más nueva va primero)

@@ -10,6 +10,29 @@
 (function(){
 var D = {
 
+/* Ranking 2027 (26-dic-2026) */
+"Ranking":{en:"Standings",pt:"Ranking"},
+"Ranking 2027":{en:"2027 Standings",pt:"Ranking 2027"},
+"Temporadas 2027 y 2026.":{en:"2027 and 2026 seasons.",pt:"Temporadas 2027 e 2026."},
+"FIM Latin America":{en:"FIM Latin America",pt:"FIM Latin America"},
+"Elige la temporada.":{en:"Choose the season.",pt:"Escolha a temporada."},
+"Temporada 2027 · Todavía no se corrió ninguna carrera: todos los pilotos están en cero. La primera fecha es en Goiânia, del 2 al 4 de abril.":{en:"2027 season · No races have been run yet: every rider is on zero. The first round is in Goiânia, April 2-4.",pt:"Temporada 2027 · Ainda não houve nenhuma corrida: todos os pilotos estão com zero. A primeira etapa é em Goiânia, de 2 a 4 de abril."},
+"Clasificación general final de la temporada 2026.":{en:"Final overall standings of the 2026 season.",pt:"Classificação geral final da temporada 2026."},
+
+/* Calendario provisorio 2027 (26-dic-2026) */
+"FIM Latin America · Temporada 2027":{en:"FIM Latin America · 2027 Season",pt:"FIM Latin America · Temporada 2027"},
+"Calendario provisorio · Seis fechas · 3 en Brasil y 3 en Argentina · Road to MotoGP.":{en:"Provisional calendar · Six rounds · 3 in Brazil and 3 in Argentina · Road to MotoGP.",pt:"Calendário provisório · Seis etapas · 3 no Brasil e 3 na Argentina · Road to MotoGP."},
+"Temporada anterior":{en:"Previous season",pt:"Temporada anterior"},
+"Confirmada":{en:"Confirmed",pt:"Confirmada"},
+"Gran Final · Brasil":{en:"Grand Final · Brazil",pt:"Grande Final · Brasil"},
+"2–4 ABR · Junto a MotoGP":{en:"APR 2–4 · Alongside MotoGP",pt:"2–4 ABR · Junto com a MotoGP"},
+"9–11 ABR · Junto a MotoGP":{en:"APR 9–11 · Alongside MotoGP",pt:"9–11 ABR · Junto com a MotoGP"},
+"14–16 MAY":{en:"MAY 14–16",pt:"14–16 MAI"},
+"20–22 AGO":{en:"AUG 20–22",pt:"20–22 AGO"},
+"22–24 OCT · Sede por confirmar":{en:"OCT 22–24 · Venue to be confirmed",pt:"22–24 OUT · Sede a confirmar"},
+"19–21 NOV · Sede por confirmar":{en:"NOV 19–21 · Venue to be confirmed",pt:"19–21 NOV · Sede a confirmar"},
+"Las 6 fechas de la temporada 2027.":{en:"The 6 rounds of the 2027 season.",pt:"As 6 etapas da temporada 2027."},
+
 /* Portada y noticia Pilotos 2027 (26-dic-2026) */
 "Temporada 2027":{en:"2027 Season",pt:"Temporada 2027"},
 "17 pilotos · 10 países":{en:"17 riders · 10 countries",pt:"17 pilotos · 10 países"},

@@ -1,6 +1,10 @@
-/* ============================================================
+/* =====================================================  },
+  {
+    fecha: "2026-12-26",
    NOTICIAS — Mobil Moto4 Latin Cup
-   ============================================================
+   =====================================================  },
+  {
+    fecha: "2026-12-26",
    CÓMO AGREGAR UNA NOTICIA (desde GitHub web, botón del lápiz):
    1. Copia un bloque completo { ... }, del { al },
    2. Pégalo ARRIBA del primero (la más nueva va primero)
@@ -21,6 +25,15 @@ window.NOTICIAS = [
     imagen: "NOTICIAS-IG/DhVfqMEG288.jpg",
     ig: "DhVfqMEG288",
     cuerpo: "La Mobil Moto4 Latin Cup ya tiene a sus pilotos para la temporada 2027: 17 pilotos de 10 países.<br><br>🇦🇷 <b>Argentina</b>: Santiago Gossa (16)<br>🇧🇷 <b>Brasil</b>: João Teixeira (16), Murilo Gomes (16), Willian Santos de Oliveira (16)<br>🇨🇴 <b>Colombia</b>: Jhon López (17), Keller Farfán (14), Lyam Ríos (15)<br>🇨🇷 <b>Costa Rica</b>: Franco Naranjo (17)<br>🇪🇨 <b>Ecuador</b>: Sebastián López (16)<br>🇪🇸 <b>España</b>: José Pérez (16)<br>🇺🇸 <b>Estados Unidos</b>: Kensei Matsudaira (16)<br>🇫🇷 <b>Francia</b>: Louis Coulom (15)<br>🇲🇽 <b>México</b>: Diego Medina (15), Gael Olivo (17), Ian Ceja (20), Santiago Vega (15)<br>🇵🇾 <b>Paraguay</b>: Oliver Cuevas (15)<br><br>Nos vemos en Goiânia, del 2 al 4 de abril.<br><br><i>Entre paréntesis, la edad de cada piloto al 2 de abril de 2027.</i>"
+  },
+  {
+    fecha: "2026-12-26",
+    categoria: "Instagram",
+    titulo: "CUERPO A CUERPO 🏁",
+    bajada: "CUERPO A CUERPO 🏁 Así se corrió la final de Goiânia.  🇬🇧 SIDE BY SIDE 🏁 This is how the Goiânia final was raced.  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/DhbRRFVDhYi.jpg",
+    ig: "DhbRRFVDhYi",
+    cuerpo: "CUERPO A CUERPO 🏁<br>Así se corrió la final de Goiânia.<br><br>🇬🇧 SIDE BY SIDE 🏁<br>This is how the Goiânia final was raced.<br><br>#RoadToMotoGP #Moto4LatinCup"
   },
   {
     fecha: "2026-12-25",

@@ -9,6 +9,11 @@
    ============================================================ */
 (function(){
 var D = {
+"Grilla 2027":{en:"2027 Grid",pt:"Grid 2027"},
+"17 pilotos de 10 países.":{en:"17 riders from 10 countries.",pt:"17 pilotos de 10 países."},
+"La grilla 2027: 17 pilotos.":{en:"The 2027 grid: 17 riders.",pt:"O grid 2027: 17 pilotos."},
+"Edad de cada piloto al 2 de abril de 2027.":{en:"Each rider's age on April 2, 2027.",pt:"Idade de cada piloto em 2 de abril de 2027."},
+"20 años":{en:"20 years old",pt:"20 anos"},
 "Ranking 2025":{en:"2025 Standings",pt:"Ranking 2025"},
 "Campeón 2026":{en:"2026 Champion",pt:"Campeão 2026"},
 "Campeón 2025":{en:"2025 Champion",pt:"Campeão 2025"},

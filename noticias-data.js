@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-27",
+    categoria: "Instagram",
+    titulo: "PILOTOS 2026: MURILO GOMES 🏁",
+    bajada: "PILOTOS 2026: MURILO GOMES 🏁 #42 en la Mobil Moto4 Latin Cup.  🇬🇧 2026 RIDERS: MURILO GOMES 🏁 #42 in the Mobil Moto4 Latin Cup.  @pilotomurilogomes  #RoadToMotoGP #Moto4LatinCu",
+    imagen: "NOTICIAS-IG/Dhd-HmQGjc1.jpg",
+    ig: "Dhd-HmQGjc1",
+    cuerpo: "PILOTOS 2026: MURILO GOMES 🏁<br>#42 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: MURILO GOMES 🏁<br>#42 in the Mobil Moto4 Latin Cup.<br><br>@pilotomurilogomes<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-26",
     categoria: "Campeonato",
     titulo: "Estos son los 17 pilotos de la Mobil Moto4 Latin Cup 2027",

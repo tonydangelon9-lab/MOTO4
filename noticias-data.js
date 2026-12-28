@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-28",
+    categoria: "Instagram",
+    titulo: "PILOTOS 2026: ULISES WEYRAUCH 🏁",
+    bajada: "PILOTOS 2026: ULISES WEYRAUCH 🏁 #64 en la Mobil Moto4 Latin Cup.  🇬🇧 2026 RIDERS: ULISES WEYRAUCH 🏁 #64 in the Mobil Moto4 Latin Cup.  @ulises_w_64  #RoadToMotoGP #Moto4LatinCu",
+    imagen: "NOTICIAS-IG/Dhgi5tAoW_V.jpg",
+    ig: "Dhgi5tAoW_V",
+    cuerpo: "PILOTOS 2026: ULISES WEYRAUCH 🏁<br>#64 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: ULISES WEYRAUCH 🏁<br>#64 in the Mobil Moto4 Latin Cup.<br><br>@ulises_w_64<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-27",
     categoria: "Instagram",
     titulo: "PILOTOS 2026: MURILO GOMES 🏁",

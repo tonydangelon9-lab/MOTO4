@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-29",
+    categoria: "Instagram",
+    titulo: "PILOTOS 2026: OLIVER CUEVAS 🏁",
+    bajada: "PILOTOS 2026: OLIVER CUEVAS 🏁 #33 en la Mobil Moto4 Latin Cup.  🇬🇧 2026 RIDERS: OLIVER CUEVAS 🏁 #33 in the Mobil Moto4 Latin Cup.  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/DhjHsd4lJtQ.jpg",
+    ig: "DhjHsd4lJtQ",
+    cuerpo: "PILOTOS 2026: OLIVER CUEVAS 🏁<br>#33 en la Mobil Moto4 Latin Cup.<br><br>🇬🇧 2026 RIDERS: OLIVER CUEVAS 🏁<br>#33 in the Mobil Moto4 Latin Cup.<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-28",
     categoria: "Instagram",
     titulo: "PILOTOS 2026: ULISES WEYRAUCH 🏁",

@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2026-12-31",
+    categoria: "Instagram",
+    titulo: "GRACIAS 2026 🏁",
+    bajada: "GRACIAS 2026 🏁 Gracias a pilotos, equipos, familias y a todos los que nos siguieron este año.  🇬🇧 THANK YOU 2026 🏁 Thank you to the riders, teams, families and everyone who fol",
+    imagen: "NOTICIAS-IG/DhoRSPCiRF0.jpg",
+    ig: "DhoRSPCiRF0",
+    cuerpo: "GRACIAS 2026 🏁<br>Gracias a pilotos, equipos, familias y a todos los que nos siguieron este año.<br><br>🇬🇧 THANK YOU 2026 🏁<br>Thank you to the riders, teams, families and everyone who followed us this year.<br><br>@kensei74racing<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-29",
     categoria: "Instagram",
     titulo: "PILOTOS 2026: OLIVER CUEVAS 🏁",

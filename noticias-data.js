@@ -14,6 +14,15 @@
 
 window.NOTICIAS = [
   {
+    fecha: "2027-01-01",
+    categoria: "Instagram",
+    titulo: "FELIZ 2027 🏁",
+    bajada: "FELIZ 2027 🏁 Feliz año nuevo. Nos vemos en pista.  🇬🇧 HAPPY 2027 🏁 Happy New Year. See you on track.  #RoadToMotoGP #Moto4LatinCup",
+    imagen: "NOTICIAS-IG/DhozntvGop9.jpg",
+    ig: "DhozntvGop9",
+    cuerpo: "FELIZ 2027 🏁<br>Feliz año nuevo. Nos vemos en pista.<br><br>🇬🇧 HAPPY 2027 🏁<br>Happy New Year. See you on track.<br><br>#RoadToMotoGP #Moto4LatinCup"
+  },
+  {
     fecha: "2026-12-31",
     categoria: "Instagram",
     titulo: "GRACIAS 2026 🏁",
